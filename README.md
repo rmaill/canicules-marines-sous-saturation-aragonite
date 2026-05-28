@@ -19,4 +19,4 @@ Ce répertoire contient les scripts python utilisés pour mener l'analyse de co-
 Remarque : Les scripts ci-dessus sont liés à la configuration d'un environnement de travail spécifique (chemins, dépendances, versions, etc.). Ils ne sont pas immédiatement réutilisables sans adaptation.
 
 ## À propos
-L'ensemble des scripts a été écrit dans le cadre d'un mémoire de fin d'étude sur la co-occurrence de canicules marines et de sous-saturation d'aragonite dans l'océan Arctique, réalisé par Roseline Maillard et encadré par les professeurs Thierry Fichefet et François Massonnet (Université catholique de Louvain, Louvain-la-Neuve, Belgium).
+L'ensemble des scripts a été écrit dans le cadre d'un mémoire de fin d'étude sur la co-occurrence de canicules marines et de sous-saturation d'aragonite dans l'océan Arctique, réalisé par Roseline Maillard et encadré par les professeurs Thierry Fichefet et François Massonnet (Université catholique de Louvain, Louvain-la-Neuve, Belgique).
